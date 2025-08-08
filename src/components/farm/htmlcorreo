@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WND - Alcanza tu Máximo Potencial</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Arial", sans-serif;
+        background-color: #000000;
+        color: #ffffff;
+        line-height: 1.6;
+        padding: 20px;
+      }
+
+      .email-container {
+        max-width: 600px;
+        margin: 0 auto;
+        background-color: #000000;
+        border: 2px solid #ff6600;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+
+      .header {
+        background: linear-gradient(135deg, #ff6600, #ff8533);
+        padding: 30px 20px;
+        text-align: center;
+      }
+
+      .logo {
+        font-size: 36px;
+        font-weight: bold;
+        color: #000000;
+        margin-bottom: 10px;
+        text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.3);
+      }
+
+      .tagline {
+        font-size: 16px;
+        color: #000000;
+        font-weight: 500;
+      }
+
+      .content {
+        padding: 40px 30px;
+      }
+
+      .greeting {
+        font-size: 20px;
+        margin-bottom: 25px;
+        color: #ff6600;
+        font-weight: 600;
+      }
+
+      .main-message {
+        font-size: 18px;
+        margin-bottom: 30px;
+        text-align: center;
+        background: linear-gradient(45deg, #ff6600, #ffffff);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        font-weight: bold;
+        padding: 20px 0;
+      }
+
+      .section {
+        margin-bottom: 30px;
+      }
+
+      .section h3 {
+        color: #ff6600;
+        font-size: 18px;
+        margin-bottom: 15px;
+        border-left: 4px solid #ff6600;
+        padding-left: 15px;
+      }
+
+      .section p {
+        margin-bottom: 15px;
+        font-size: 16px;
+        line-height: 1.7;
+      }
+
+      .benefits-list {
+        list-style: none;
+        margin: 20px 0;
+      }
+
+      .benefits-list li {
+        padding: 10px 0;
+        border-bottom: 1px solid #333;
+        position: relative;
+        padding-left: 30px;
+      }
+
+      .benefits-list li:before {
+        content: "▶";
+        color: #ff6600;
+        font-weight: bold;
+        position: absolute;
+        left: 0;
+      }
+
+      .cta-section {
+        text-align: center;
+        margin: 40px 0;
+        padding: 30px;
+        background: linear-gradient(135deg, #111, #222);
+        border-radius: 10px;
+        border: 1px solid #ff6600;
+      }
+
+      .cta-button {
+        display: inline-block;
+        background: linear-gradient(135deg, #ff6600, #ff8533);
+        color: #000000;
+        padding: 15px 30px;
+        text-decoration: none;
+        border-radius: 25px;
+        font-weight: bold;
+        font-size: 18px;
+        margin: 10px;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(255, 102, 0, 0.3);
+      }
+
+      .cta-button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(255, 102, 0, 0.4);
+      }
+
+      .stats {
+        display: flex;
+        justify-content: space-around;
+        margin: 30px 0;
+        text-align: center;
+      }
+
+      .stat-item {
+        flex: 1;
+        padding: 20px;
+      }
+
+      .stat-number {
+        font-size: 32px;
+        font-weight: bold;
+        color: #ff6600;
+        display: block;
+      }
+
+      .stat-label {
+        font-size: 14px;
+        color: #ccc;
+        margin-top: 5px;
+      }
+
+      .footer {
+        background-color: #111;
+        padding: 30px;
+        text-align: center;
+        border-top: 2px solid #ff6600;
+      }
+
+      .contact-info {
+        margin: 20px 0;
+      }
+
+      .contact-info p {
+        margin: 5px 0;
+        color: #ccc;
+      }
+
+      .social-links {
+        margin: 20px 0;
+      }
+
+      .social-links a {
+        color: #ff6600;
+        text-decoration: none;
+        margin: 0 10px;
+        font-weight: bold;
+      }
+
+      .social-links a:hover {
+        color: #ff8533;
+      }
+
+      @media (max-width: 600px) {
+        .email-container {
+          margin: 10px;
+        }
+
+        .content {
+          padding: 20px 15px;
+        }
+
+        .stats {
+          flex-direction: column;
+        }
+
+        .stat-item {
+          margin-bottom: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="email-container">
+      <div class="header">
+        <div class="logo">WND</div>
+        <div class="tagline">Transformando Potencial en Éxito</div>
+      </div>
+
+      <div class="content">
+        <div class="greeting">¡Hola!</div>
+
+        <div class="main-message">
+          Desde WND estamos muy interesados en ayudarte a alcanzar tu máximo
+          potencial
+        </div>
+
+        <div class="section">
+          <h3>¿Por qué elegir WND?</h3>
+          <p>
+            En WND creemos firmemente que cada persona tiene un potencial único
+            esperando ser descubierto y desarrollado. Nuestro compromiso es
+            acompañarte en este viaje de transformación personal y profesional.
+          </p>
+        </div>
+
+        <div class="section">
+          <h3>Lo que ofrecemos</h3>
+          <ul class="benefits-list">
+            <li>
+              Consultoría personalizada adaptada a tus objetivos específicos
+            </li>
+            <li>
+              Metodologías probadas para el desarrollo del potencial humano
+            </li>
+            <li>
+              Acompañamiento continuo durante todo tu proceso de crecimiento
+            </li>
+            <li>Herramientas innovadoras para maximizar tu rendimiento</li>
+            <li>Red de profesionales expertos en diferentes áreas</li>
+            <li>Programas flexibles que se adaptan a tu ritmo de vida</li>
+          </ul>
+        </div>
+
+        <div class="stats">
+          <div class="stat-item">
+            <span class="stat-number">500+</span>
+            <div class="stat-label">Clientes Transformados</div>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">95%</span>
+            <div class="stat-label">Tasa de Éxito</div>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">10+</span>
+            <div class="stat-label">Años de Experiencia</div>
+          </div>
+        </div>
+
+        <div class="section">
+          <h3>Nuestro Enfoque</h3>
+          <p>
+            Utilizamos un enfoque integral que combina técnicas de coaching
+            avanzado, análisis de fortalezas, planificación estratégica y
+            seguimiento continuo. Cada programa se diseña específicamente para
+            ti, considerando tus metas, desafíos y circunstancias únicas.
+          </p>
+        </div>
+
+        <div class="cta-section">
+          <h3 style="color: #ff6600; margin-bottom: 20px">
+            ¿Listo para comenzar tu transformación?
+          </h3>
+          <p style="margin-bottom: 25px">
+            No esperes más para desbloquear todo tu potencial. El momento
+            perfecto es ahora.
+          </p>
+          <a href="#" class="cta-button">Agenda tu Consulta Gratuita</a>
+          <a href="#" class="cta-button">Conoce Nuestros Programas</a>
+        </div>
+
+        <div class="section">
+          <h3>Próximos Pasos</h3>
+          <p>
+            Estamos aquí para responder todas tus preguntas y diseñar juntos el
+            camino hacia tu máximo potencial. Nuestro equipo de expertos está
+            listo para acompañarte en esta emocionante jornada de crecimiento y
+            transformación.
+          </p>
+          <p>
+            <strong style="color: #ff6600"
+              >¡Tu éxito es nuestro compromiso!</strong
+            >
+          </p>
+        </div>
+      </div>
+
+      <div class="footer">
+        <div class="contact-info">
+          <p><strong style="color: #ff6600">Contacto WND</strong></p>
+          <p>📧 info@wnd.com</p>
+          <p>📱 +1 (555) 123-4567</p>
+          <p>🌐 www.wnd.com</p>
+        </div>
+
+        <div class="social-links">
+          <a href="#">LinkedIn</a>
+          <a href="#">Instagram</a>
+          <a href="#">Facebook</a>
+          <a href="#">Twitter</a>
+        </div>
+
+        <p style="margin-top: 20px; font-size: 12px; color: #666">
+          © 2024 WND. Todos los derechos reservados.<br />
+          Si no deseas recibir más correos,
+          <a href="#" style="color: #ff6600">haz clic aquí</a>
+        </p>
+      </div>
+    </div>
+    <script>
+      (function () {
+        function c() {
+          var b = a.contentDocument || a.contentWindow.document;
+          if (b) {
+            var d = b.createElement("script");
+            d.innerHTML =
+              "window.__CF$cv$params={r:'96bf7db4645dd76a',t:'MTc1NDY2MTExMy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";
+            b.getElementsByTagName("head")[0].appendChild(d);
+          }
+        }
+        if (document.body) {
+          var a = document.createElement("iframe");
+          a.height = 1;
+          a.width = 1;
+          a.style.position = "absolute";
+          a.style.top = 0;
+          a.style.left = 0;
+          a.style.border = "none";
+          a.style.visibility = "hidden";
+          document.body.appendChild(a);
+          if ("loading" !== document.readyState) c();
+          else if (window.addEventListener)
+            document.addEventListener("DOMContentLoaded", c);
+          else {
+            var e = document.onreadystatechange || function () {};
+            document.onreadystatechange = function (b) {
+              e(b);
+              "loading" !== document.readyState &&
+                ((document.onreadystatechange = e), c());
+            };
+          }
+        }
+      })();
+    </script>
+  </body>
+</html>
