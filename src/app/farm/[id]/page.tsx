@@ -2,27 +2,11 @@
 
 import { useEffect, useState } from "react";
 import { useRouter, useParams } from "next/navigation";
-import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import {
-  ArrowLeft,
-  MilkIcon as Cow,
-  DollarSign,
-  Users,
-  Package,
-  Plus,
-  Edit,
-  Trash2,
-  Milk,
-} from "lucide-react";
+import { MilkIcon as Cow, DollarSign, Package, Milk } from "lucide-react";
 import Link from "next/link";
 import { ExpensesSection } from "@/components/farm/expenses-section";
 import { InventorySection } from "@/components/farm/inventory-section";
@@ -305,17 +289,16 @@ export default function FarmDetailPage() {
                       Ingresos
                     </TabsTrigger>
                   </TabsList>
-
                   <TabsContent value="expenses" className="mt-6">
                     <ExpensesSection farmId={selectedFarm.id} />
                   </TabsContent>
 
                   <TabsContent value="inventory" className="mt-6">
-                    <InventorySection farmId={selectedFarm.id} />
+                    <InventorySection farmId={String(selectedFarm.id)} />
                   </TabsContent>
 
                   <TabsContent value="income" className="mt-6">
-                    <IncomeSection farmId={selectedFarm.id} />
+                    <IncomeSection farmId={String(selectedFarm.id)} />
                   </TabsContent>
                 </Tabs>
               </Card>
